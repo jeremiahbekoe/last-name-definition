@@ -1,0 +1,20 @@
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { width: 1584px; height: 396px; overflow: hidden; font-family: 'Inter', sans-serif; display: flex; align-items: center; }
+    .banner { width: 100%; height: 100%; background: linear-gradient(135deg, #1B2A4A 0%, #3D2A0A 100%); position: relative; display: flex; align-items: center; padding: 0 100px; }
+    .banner::before { content: ''; position: absolute; inset: 0; background: linear-gradient(125deg, rgba(255,255,255,0.04) 0%, transparent 55%, rgba(201,169,110,0.08) 100%); pointer-events: none; }
+    .deco { position: absolute; right: 80px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 10px; opacity: 0.2; }
+    .deco-line { height: 1px; background: #C9A96E; }
+    .content { position: relative; z-index: 1; }
+    .word-line { display: flex; align-items: baseline; gap: 24px; margin-bottom: 4px; }
+    .word { font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 96px; color: #ffffff; letter-spacing: -2px; line-height: 1; }
+    .pos { font-family: 'Inter', sans-serif; font-weight: 300; font-size: 24px; color: #C9A96E; letter-spacing: 0.12em; text-transform: uppercase; padding-bottom: 8px; }
+    .phonetic { font-family: 'Inter', sans-serif; font-size: 17px; color: rgba(255,255,255,0.45); letter-spacing: 0.04em; margin-bottom: 28px; }
+    .phonetic span { margin-right: 14px; color: rgba(255,255,255,0.3); }
+    .divider { width: 48px; height: 2px; background: #C9A96E; margin-bottom: 24px; }
+    .def-heading { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 18px; color: rgba(255,255,255,0.5); margin-bottom: 16px; }
+    .def-heading em { font-style: italic; color: #C9A96E; }
+    .definition { display: flex; gap: 16px; align-items: baseline; max-width: 860px; }
+    .def-number { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 18px; color: rgba(255,255,255,0.5); flex-shrink: 0; }
+    .def-colon { font-size: 17px; color: rgba(255,255,255,0.4); flex-shrink: 0; }
+    .def-text { font-size: 19px; color: rgba(255,255,255,0.85); line-height: 1.6; font-weight: 300; }
+    .highlight { color: #C9A96E; font-style: italic; }
